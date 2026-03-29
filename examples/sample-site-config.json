@@ -1,0 +1,26 @@
+{
+  "site_slug": "sunrise-local",
+  "site_name": "Sunrise Local",
+  "primary_niches": ["solar"],
+  "supported_regions": ["US"],
+  "page_types": ["city", "city_category", "faq"],
+  "content_tone": "practical, clear, comparison-oriented",
+  "title_patterns": [
+    "Best {category} Companies in {city}, {region}",
+    "Top {category} Providers in {city}"
+  ],
+  "meta_patterns": [
+    "Compare local {category} providers in {city}, {region}. Reviews, service fit, and useful market context.",
+    "Find {category} businesses in {city} with structured local comparison pages."
+  ],
+  "faq_style": "practical and concise",
+  "internal_linking_rules": [
+    "link city pages to category hubs",
+    "link related nearby city pages when relevant"
+  ],
+  "publish_thresholds": {
+    "min_entities_for_city_page": 5,
+    "min_quality_score": 0.6
+  },
+  "schema_type": "LocalBusiness"
+}

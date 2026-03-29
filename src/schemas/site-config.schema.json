@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SiteConfig",
+  "type": "object",
+  "required": ["site_slug", "site_name", "primary_niches", "page_types", "content_tone"],
+  "properties": {
+    "site_slug": { "type": "string" },
+    "site_name": { "type": "string" },
+    "primary_niches": { "type": "array", "items": { "type": "string" } },
+    "supported_regions": { "type": "array", "items": { "type": "string" } },
+    "page_types": { "type": "array", "items": { "type": "string" } },
+    "content_tone": { "type": "string" },
+    "title_patterns": { "type": "array", "items": { "type": "string" } },
+    "meta_patterns": { "type": "array", "items": { "type": "string" } },
+    "faq_style": { "type": "string" },
+    "internal_linking_rules": { "type": "array", "items": { "type": "string" } },
+    "publish_thresholds": { "type": "object" },
+    "schema_type": { "type": "string" }
+  }
+}

@@ -1,0 +1,3 @@
+site_slug,business_id,segment,reason_selected,review_required,outreach_ready,notes
+sunrise-local,biz_001,website-present,high completeness score; strong niche fit,true,false,Operator review required before external action
+metro-contractors,biz_002,website-missing,good category fit; weaker completeness,true,false,Needs manual verification before any handoff

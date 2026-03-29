@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BusinessRecord",
+  "type": "object",
+  "required": ["id", "source", "name", "category_normalized", "address_locality", "address_region", "country_code"],
+  "properties": {
+    "id": { "type": "string" },
+    "source": { "type": "string" },
+    "source_id": { "type": "string" },
+    "name": { "type": "string" },
+    "normalized_name": { "type": "string" },
+    "category_raw": { "type": "string" },
+    "category_normalized": { "type": "string" },
+    "website": { "type": "string" },
+    "phone": { "type": "string" },
+    "email_present": { "type": "boolean" },
+    "address_locality": { "type": "string" },
+    "address_region": { "type": "string" },
+    "country_code": { "type": "string" },
+    "review_count": { "type": "number" },
+    "rating": { "type": "number" },
+    "description_raw": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "quality_score": { "type": "number" },
+    "completeness_score": { "type": "number" },
+    "canonical_key": { "type": "string" }
+  }
+}
